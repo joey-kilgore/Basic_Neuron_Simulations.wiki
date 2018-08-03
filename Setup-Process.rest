@@ -1,8 +1,12 @@
-# Setup
+Setup
+
 Resources : 
-[Download Neuron](https://neuron.yale.edu/neuron/download)
-[Download Anaconda](https://www.anaconda.com/download/) : Python 2.7 Version
-[Video Tutorial](https://www.youtube.com/watch?v=jWjiPWG3DKY)
+
+Download Neuron : https://neuron.yale.edu/neuron/download
+
+Download Anaconda : https://www.anaconda.com/download/ Python 2.7 Version
+
+Video Tutorial : https://www.youtube.com/watch?v=jWjiPWG3DKY++++
 
 1. Download Neuron
   a. Goto the link above

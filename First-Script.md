@@ -25,3 +25,10 @@ as a point current source for the simulation
 0.22500000000000006,-65.99635819115552  
 
 This simulation is just a basic introduction to building a neuron and making sure everything is up and running properly.  
+
+## Running R  
+The R code within the FirstScript folder can easily be opened in Visual Studio, by opening the .sln file  
+The three graphs below will be generated (no special data analysis just straight data visualization)  
+![alt text](https://github.com/mrjoeboo123/Basic_Neuron_Simulations/blob/master/Graphs/FirstScriptR/plot0.jpeg "Plot0 Graph")  
+![alt text](https://github.com/mrjoeboo123/Basic_Neuron_Simulations/blob/master/Graphs/FirstScriptR/plot1.jpeg "Plot1 Graph")  
+![alt text](https://github.com/mrjoeboo123/Basic_Neuron_Simulations/blob/master/Graphs/FirstScriptR/plot2.jpeg "Plot2 Graph")  
